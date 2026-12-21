@@ -134,6 +134,18 @@ h1, h2, h3, h4 {
 }
 
 /* ---------- Header ---------- */
+.site-notice {
+  background: var(--navy-700);
+  color: var(--white);
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  text-align: center;
+  padding: 10px var(--gutter);
+}
+.site-notice__text { margin: 0; }
+.site-notice strong { color: var(--coral-400); font-weight: 700; }
+.site-notice__extra { color: var(--ocean-300); }
+
 .site-header {
   position: sticky;
   top: 0;

@@ -1,5 +1,10 @@
 /* Coral Point Dental — Site Script */
 
+/* ── Temporary notice: hide once its end date has passed ── */
+document.querySelectorAll('.site-notice[data-until]').forEach(el => {
+  if (Date.now() >= Date.parse(el.dataset.until)) el.remove();
+});
+
 /* ── Service data ── */
 const SERVICES = [
   {
